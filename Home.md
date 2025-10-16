@@ -24,6 +24,7 @@ Manejado desde GitHub
 
 ```java
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+
 ```
 <img width="1161" height="556" alt="image" src="https://github.com/user-attachments/assets/bb140e67-4efd-44c8-a8fc-10f97106f4c3" />
 
@@ -36,21 +37,27 @@ git status
 ```
 Analizar la salida en consola
 
+
 <img width="722" height="285" alt="image" src="https://github.com/user-attachments/assets/6c1488f8-7c9e-4968-84d4-3332a695ef1e" />
+
 
 6. Ejecutar el comando
 
 ```
 git add .
 ```
+
 <img width="755" height="337" alt="image" src="https://github.com/user-attachments/assets/dd9dd296-2c35-4ffc-8e07-715c85451a27" />
+
 
 
 7. Ejecutar el comando
 
 ```
+
 git commit -a -m "primer commit"
 ```
+
 
 8. Ejecutar el comando
 
