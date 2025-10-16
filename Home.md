@@ -61,7 +61,9 @@ git commit -a -m "primer commit"
 
 8. Ejecutar el comando
 
+
 <img width="753" height="242" alt="image" src="https://github.com/user-attachments/assets/11e638c2-4ae8-4820-b512-d3232feddd95" />
+
 
 git push
 ```
