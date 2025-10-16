@@ -68,7 +68,10 @@ git commit -a -m "primer commit"
 git push
 ```
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
+
+
 <img width="749" height="206" alt="image" src="https://github.com/user-attachments/assets/a542ff42-4f65-4d88-8af1-4fc109dbcb34" />
+
 
 9. Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, **debe revisar los casos previos**.
 
@@ -80,14 +83,18 @@ Manejado desde GitHub
 Versionado a través de Git
 Creado por <ubicar su usuario de github>
 ```
+
 <img width="1159" height="777" alt="image" src="https://github.com/user-attachments/assets/ca375b9f-1fd6-48bf-8981-65df2284475f" />
+
 
 11. Ejecutar el comando
 
 ```
 git add .
 ```
+
 <img width="753" height="82" alt="image" src="https://github.com/user-attachments/assets/b2319670-5fcb-4a35-a8bc-d35c720b5f08" />
+
 
 
 En esta **circunstacia el comando git add sería opcional**; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
@@ -98,7 +105,9 @@ En esta **circunstacia el comando git add sería opcional**; pues, no hay archiv
 git commit -a -m "segundo commit"
 ```
 
+
 <img width="744" height="125" alt="image" src="https://github.com/user-attachments/assets/44c5a9f6-517c-41db-8130-9e199e8a1fce" />
+
 
 13. Ejecutar el comando
 
@@ -107,6 +116,7 @@ git push
 ```
 
 <img width="740" height="230" alt="image" src="https://github.com/user-attachments/assets/aba11b8a-fc25-4737-afe0-b60f8d76c876" />
+
 
 14. Verificar que el repositorio en su cuenta de github esté actualizado.
 
